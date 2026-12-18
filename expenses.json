@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "date": "2026-11-28",
+        "category": "Food",
+        "description": "Weekly shop",
+        "amount": 32.4
+    },
+    {
+        "id": 2,
+        "date": "2026-11-30",
+        "category": "Transport",
+        "description": "Bus pass top-up",
+        "amount": 15.0
+    },
+    {
+        "id": 3,
+        "date": "2026-12-02",
+        "category": "Study",
+        "description": "Notebook and pens",
+        "amount": 8.25
+    }
+]
