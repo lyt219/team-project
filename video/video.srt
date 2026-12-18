@@ -1,35 +1,35 @@
 ﻿1
-00:00:00,450 --> 00:00:03,700
+00:00:00,350 --> 00:00:04,745
 This is a simple Personal Expense Tracker.
 
 2
-00:00:04,450 --> 00:00:08,575
+00:00:05,617 --> 00:00:11,206
 Here are the saved expenses, with the total at the bottom.
 
 3
-00:00:11,450 --> 00:00:13,780
+00:00:12,617 --> 00:00:15,902
 Now I'll add an expense.
 
 4
-00:00:13,800 --> 00:00:18,137
+00:00:16,202 --> 00:00:23,157
 I enter the date, category, description and amount.
 
 5
-00:00:21,450 --> 00:00:25,687
+00:00:24,017 --> 00:00:32,166
 The search option matches text in a description or category.
 
 6
-00:00:27,450 --> 00:00:29,605
+00:00:33,017 --> 00:00:35,961
 I can edit an expense.
 
 7
-00:00:29,625 --> 00:00:32,775
+00:00:36,261 --> 00:00:39,759
 Here I'll change its description and amount.
 
 8
-00:00:35,450 --> 00:00:39,187
+00:00:41,017 --> 00:00:44,750
 To delete it, I enter its ID and confirm.
 
 9
-00:00:41,450 --> 00:00:43,250
+00:00:47,017 --> 00:00:48,873
 That's the demo.

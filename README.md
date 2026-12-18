@@ -24,9 +24,9 @@ python -m unittest test_expense_tracker.py -v
 
 ## Demo
 
-A 44-second console demo with English narration and burned-in subtitles is in
-[`video/video.mp4`](video/video.mp4). The subtitle file is
-[`video/video.srt`](video/video.srt). The narration uses synthetic speech.
+A 50-second console demo with English narration recorded by a team member
+and burned-in subtitles is in [`video/video.mp4`](video/video.mp4). The
+subtitle file is [`video/video.srt`](video/video.srt).
 
 ## Submission
 
